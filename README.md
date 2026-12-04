@@ -1,27 +1,24 @@
- Hi, I'm Awethu
+# 💫 About Me:
+ Hi, I'm Awethu<br><br>I'm an IT professional with a Diploma in Information Technology (Software Development), passionate about building practical software solutions, exploring data, and using technology to solve real-world problems.<br><br>My interests span software development, data analytics, and IT infrastructure. I enjoy learning new technologies, experimenting with ideas, and turning concepts into useful solutions.<br><br>Technical Skills<br><br>- Frontend: React, Angular, TypeScript, JavaScript<br>  Backend: Node.js, Express.js, C#, ASP.NET MVC<br>- Data Analytics: Python, Pandas, Power BI, Data Visualization<br>- Databases: MySQL<br>- IT & Infrastructure: Microsoft 365, MikroTik, Windows Administration, Networking, VPN and Device Management<br><br> What I'm Working On<br><br>- Building practical web applications using React and TypeScript.<br>- Exploring Angular and modern frontend development.<br>- Developing full-stack applications and improving my backend skills.<br>- Exploring data analytics, data visualization, and working with datasets.<br>- Expanding my knowledge of cloud computing and networking.<br><br> My Goal<br><br>To become a well-rounded technology professional, building meaningful software solutions, turning data into useful insights, and continuously growing my knowledge across different areas of IT.<br><br>lways learning. Always building.
 
-I'm an IT professional with a Diploma in Information Technology (Software Development), passionate about building practical software solutions, exploring data, and using technology to solve real-world problems.
 
-My interests span software development, data analytics, and IT infrastructure. I enjoy learning new technologies, experimenting with ideas, and turning concepts into useful solutions.
+## 🌐 Socials:
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/awethu.flathela) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/awethuflathela/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/awethu-flathela/) 
 
-Technical Skills
+# 💻 Tech Stack:
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=for-the-badge&logo=bitwarden&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=AwethuDH&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=AwethuDH&theme=tokyonight&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=AwethuDH&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
-- Frontend: React, Angular, TypeScript, JavaScript
-  Backend: Node.js, Express.js, C#, ASP.NET MVC
-- Data Analytics: Python, Pandas, Power BI, Data Visualization
-- Databases: MySQL
-- IT & Infrastructure: Microsoft 365, MikroTik, Windows Administration, Networking, VPN and Device Management
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=AwethuDH&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
- What I'm Working On
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-- Building practical web applications using React and TypeScript.
-- Exploring Angular and modern frontend development.
-- Developing full-stack applications and improving my backend skills.
-- Exploring data analytics, data visualization, and working with datasets.
-- Expanding my knowledge of cloud computing and networking.
+---
+[![](https://komarev.com/ghpvc/?username=AwethuDH&icon=0&color=0)](https://visitcount.itsvg.in)
 
- My Goal
-
-To become a well-rounded technology professional, building meaningful software solutions, turning data into useful insights, and continuously growing my knowledge across different areas of IT.
-
-lways learning. Always building.
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
